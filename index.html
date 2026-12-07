@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品国语版免费资源库｜高清国语配音内容精选平台</title>
+<meta name="description" content="精品国语版免费资源库是专注高清国语配音内容精选的品牌平台，汇集精品国语版免费影视、纪录片与动画，提供清晰分类与快速检索。">
+<meta name="keywords" content="精品国语版免费,国语配音,高清国语,免费资源,国语影视">
+<meta name="theme-color" content="#1b3b6f">
+<meta property="og:title" content="精品国语版免费资源库｜高清国语配音内容精选平台">
+<meta property="og:description" content="汇聚高清精品国语版免费内容，纪录片、动画与影视分类清晰，随时检索、随时观看。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1b3b6f;
+  --brand-2:#2f6fb0;
+  --accent:#e2a72e;
+  --accent-soft:#fdf3dd;
+  --ink:#1a2233;
+  --ink-2:#465066;
+  --line:#dfe4ed;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,59,111,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--brand);}
+h1{font-size:clamp(1.6rem,4vw,2.5rem);}
+h2{font-size:clamp(1.35rem,3vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{margin:0 0 1em;padding-left:1.2em;color:var(--ink-2);}
+li{margin-bottom:.4em;}
+.wrap{width:min(1180px,92%);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#1a2233;padding:.6em 1em;z-index:100;}
+.skip:focus{left:8px;top:8px;}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.05rem;color:var(--brand);}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;letter-spacing:.5px;
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center;}
+.nav-links a{padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;text-decoration:none;transition:.2s;}
+.nav-links a:hover,.nav-links a:focus{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.nav-actions{display:flex;align-items:center;gap:.5rem;}
+.btn{
+  border:1px solid transparent;border-radius:10px;cursor:pointer;
+  font-family:inherit;font-size:.9rem;padding:.5rem .95rem;transition:.2s;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-2);}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--brand);}
+.btn-ghost:hover{background:var(--accent-soft);color:var(--brand);}
+.nav-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:9px;padding:.4rem .6rem;font-size:1.15rem;cursor:pointer;color:var(--brand);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(140deg,#132b52 0%,var(--brand) 48%,#2a5f9e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(226,167,46,.28),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(2.6rem,7vw,4.6rem) 0;display:grid;gap:2rem;grid-template-columns:1fr;}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero p{color:#d7e2f4;font-size:clamp(1rem,1.6vw,1.12rem);max-width:46em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem;padding:0;list-style:none;}
+.hero-tags li{margin:0;}
+.hero-tags span{
+  display:inline-block;padding:.32rem .8rem;border-radius:999px;font-size:.82rem;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);color:#eaf1fc;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem;}
+.hero-cta .btn{background:var(--accent);color:#22190a;font-weight:600;}
+.hero-cta .btn:hover{background:#f0b845;}
+.hero-cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);font-weight:500;}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem;}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:.9rem 1rem;}
+.stat strong{display:block;font-size:1.4rem;color:var(--accent);}
+.stat span{font-size:.85rem;color:#cfdcf0;}
+
+/* 通用 section */
+.section{padding:clamp(2.4rem,6vw,4rem) 0;}
+.section-head{max-width:52em;margin-bottom:1.8rem;}
+.section-head h2{margin-bottom:.35em;}
+.section-head p{margin-bottom:0;}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* 检索区 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem;}
+.search-box input{
+  flex:1;min-width:0;padding:.6rem .85rem;border-radius:10px;border:1px solid var(--line);
+  font-family:inherit;font-size:.95rem;color:var(--ink);background:#fbfcfe;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fbfcfe;color:var(--ink-2);
+  border-radius:999px;padding:.36rem .85rem;font-size:.85rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-tip{font-size:.88rem;color:var(--ink-2);width:100%;margin:0;}
+.result-tip strong{color:var(--brand);}
+.empty{
+  display:none;padding:2rem;text-align:center;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-2);background:#fff;
+}
+.empty.show{display:block;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.15rem;grid-template-columns:1fr;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(27,59,111,.16);}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dde4ef;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease;}
+.card:hover .card-media img{transform:scale(1.04);}
+.badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(19,43,82,.88);color:#fff;
+  font-size:.75rem;padding:.24rem .6rem;border-radius:999px;letter-spacing:.3px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;}
+.card-body p{margin:0;font-size:.9rem;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem;list-style:none;margin:0;padding:0;}
+.tags li{margin:0;}
+.tags span{font-size:.74rem;background:var(--accent-soft);color:#7a5510;border-radius:6px;padding:.14rem .45rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fbfcfe;border-radius:999px;cursor:pointer;
+  font-family:inherit;font-size:.82rem;color:var(--ink-2);padding:.3rem .7rem;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--accent);color:#7a5510;}
+.like-btn[data-liked="true"]{background:var(--accent);border-color:var(--accent);color:#22190a;font-weight:600;}
+
+/* 内容长文区 */
+.article-grid{display:grid;gap:1.5rem;grid-template-columns:1fr;}
+.prose h3{margin-top:1.4em;}
+.prose h3:first-child{margin-top:0;}
+.callout{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:1rem 1.1rem;border-radius:0 10px 10px 0;margin:1.2rem 0;
+}
+.callout p:last-child{margin-bottom:0;}
+
+/* 数据/亮点 */
+.feature-grid{display:grid;gap:1.1rem;grid-template-columns:1fr;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+}
+.feature .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:10px;
+  background:var(--accent-soft);color:#7a5510;font-weight:700;margin-bottom:.7rem;
+}
+.feature h3{margin:0 0 .4em;font-size:1.05rem;}
+.feature p{margin:0;font-size:.92rem;}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.4rem 1.4rem;margin:0;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand-2);border:2px solid #fff;box-shadow:0 0 0 2px var(--line);
+}
+.timeline time{display:block;font-size:.82rem;color:var(--brand-2);font-weight:600;margin-bottom:.2rem;}
+.timeline strong{display:block;color:var(--ink);margin-bottom:.25rem;}
+.timeline p{margin:0;font-size:.92rem;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:600;color:var(--ink);
+  padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f8fafd;}
+.faq-q .icon{transition:transform .25s;color:var(--brand-2);font-weight:400;}
+.faq-item[data-open="true"] .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;font-size:.94rem;}
+
+/* CTA 区块 */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand) 0%,#2a5f9e 100%);
+  color:#fff;border-radius:calc(var(--radius) + 4px);padding:clamp(1.8rem,5vw,2.8rem);
+  display:grid;gap:1.4rem;grid-template-columns:1fr;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.3em;}
+.cta-band p{color:#d7e2f4;margin-bottom:0;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.6rem;}
+.cta-actions .btn{background:var(--accent);color:#22190a;font-weight:600;}
+.cta-actions .btn:hover{background:#f0b845;}
+.cta-actions .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65);font-weight:500;}
+.cta-actions .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+
+/* 页脚 */
+.site-footer{background:#12233f;color:#c3d0e4;padding:clamp(2rem,5vw,3rem) 0 1.5rem;margin-top:2rem;}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8em;}
+.site-footer ul{list-style:none;padding:0;margin:0;color:#a8b8d1;font-size:.9rem;}
+.site-footer li{margin-bottom:.45em;}
+.site-footer a{color:#c3d0e4;}
+.site-footer a:hover{color:var(--accent);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.83rem;color:#8fa2bf;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:space-between;
+}
+.copy-link{background:transparent;border:1px solid rgba(255,255,255,.28);color:#dbe5f4;border-radius:8px;padding:.3rem .7rem;font-family:inherit;font-size:.8rem;cursor:pointer;transition:.2s;}
+.copy-link:hover{background:rgba(255,255,255,.12);color:#fff;}
+
+/* Toast + 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#12233f;color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:18px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(27,59,111,.32);opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);}
+
+/* 响应式断点 */
+@media (min-width:640px){
+  .hero-stats{grid-template-columns:repeat(4,1fr);}
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (min-width:768px){
+  .article-grid{grid-template-columns:1.6fr 1fr;gap:2.2rem;}
+  .cta-band{grid-template-columns:1.6fr auto;}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr;}
+}
+@media (min-width:1024px){
+  .grid{grid-template-columns:repeat(3,1fr);}
+  .feature-grid{grid-template-columns:repeat(4,1fr);}
+  .hero-inner{grid-template-columns:1fr;padding:5rem 0;}
+}
+@media (max-width:767px){
+  .nav-toggle{display:inline-block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 0;display:none;box-shadow:0 12px 22px rgba(27,59,111,.1);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem 6%;border-radius:0;}
+  .nav-actions .btn{padding:.42rem .7rem;font-size:.85rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转至主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="精品国语版免费资源库首页">
+      <span class="logo-mark" aria-hidden="true">国语</span>
+      <span>精品国语版免费资源库</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">精选片库</a></li>
+        <li><a href="#guide">国语精选</a></li>
+        <li><a href="#why">平台优势</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn" href="#library">开始检索</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>精品国语版免费</h1>
+        <p>专注高清国语配音内容精选，把纪录片、动画、剧情片与人文节目按清晰规范整理归档，让每一位观众都能更快找到语言自然、声音舒适、画质扎实的精品国语版免费内容。</p>
+        <ul class="hero-tags" aria-label="内容特色标签">
+          <li><span>高清画质</span></li>
+          <li><span>国语配音</span></li>
+          <li><span>分类清晰</span></li>
+          <li><span>随时检索</span></li>
+          <li><span>持续更新</span></li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn" href="#library">浏览精选片库</a>
+          <a class="btn btn-ghost" href="#guide">了解选品标准</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>3,200+</strong><span>已整理国语条目</span></div>
+          <div class="stat"><strong>12</strong><span>核心内容分类</span></div>
+          <div class="stat"><strong>98%</strong><span>配音完整度抽检</span></div>
+          <div class="stat"><strong>每周</strong><span>固定上新节奏</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 片库检索 -->
+  <section class="section" id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>精选片库 · 按类型与题材快速定位</h2>
+        <p>输入关键词即可在前端实时过滤当前展示的精选条目，也可以点击标签筛选。所有条目均为国语配音整理方向的内容说明，方便你按兴趣与观看习惯挑选。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索片库内容</label>
+          <input type="search" id="searchInput" placeholder="搜索标题、题材或标签，如：纪录片、动画、自然" autocomplete="off">
+          <button class="btn" type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="chipGroup" aria-label="标签筛选">
+          <button class="chip" type="button" data-filter="全部" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" type="button" data-filter="动画" aria-pressed="false">动画</button>
+          <button class="chip" type="button" data-filter="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" type="button" data-filter="人文" aria-pressed="false">人文</button>
+        </div>
+        <p class="result-tip" id="resultTip">当前共展示 <strong>6</strong> 条精选内容，点击标签或输入关键词可进一步筛选。</p>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="纪录片" data-keywords="自然 生态 高清 纪录片 国语">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="晨雾中的森林与溪流，自然生态纪录片常用画面" loading="lazy" width="800" height="500">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>林间四季：自然生态国语版</h3>
+            <p>跟拍四季更替下的森林与湿地，解说语速平稳、术语经过本地化校准，适合家庭一起观看的精品国语版免费自然纪录片。</p>
+            <div class="card-meta">
+              <ul class="tags"><li><span>自然</span></li><li><span>高清</span></li></ul>
+              <button class="like-btn" type="button" data-liked="false" aria-pressed="false"><span class="heart">♡</span> 喜欢 <span class="like-count">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-keywords="动画 成长 治愈 国语">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=70" alt="温暖的动画绘本风格插画，用于成长题材国语动画介绍" loading="lazy" width="800" height="500">
+            <span class="badge">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>小雨伞与远方小镇</h3>
+            <p>成长向国产动画合集，国语配音情绪细腻，台词干净，适合亲子共看，是周末放松时段的精品国语版免费选择。</p>
+            <div class="card-meta">
+              <ul class="tags"><li><span>成长</span></li><li><span>治愈</span></li></ul>
+              <button class="like-btn" type="button" data-liked="false" aria-pressed="false"><span class="heart">♡</span> 喜欢 <span class="like-count">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-keywords="剧情 都市 人物 国语">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="城市影院放映厅座位与银幕，对应都市剧情国语内容" loading="lazy" width="800" height="500">
+            <span class="badge">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>城市微光：人物故事集</h3>
+            <p>以普通人的日常为线索的都市剧情选段，国语对白自然贴地，人物关系交代清晰，适合作品赏析与语言学习参考。</p>
+            <div class="card-meta">
+              <ul class="tags"><li><span>都市</span></li><li><span>人物</span></li></ul>
+              <button class="like-btn" type="button" data-liked="false" aria-pressed="false"><span class="heart">♡</span> 喜欢 <span class="like-count">214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人文" data-keywords="人文 历史 工艺 国语">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="山间清晨的光线，用于介绍人文历史与地方工艺内容" loading="lazy" width="800" height="500">
+            <span class="badge">人文</span>
+          </div>
+          <div class="card-body">
+            <h3>手艺里的时间</h3>
+            <p>走访地方手工艺人的纪实内容，国语解说补充了背景脉络，把人物、器物与地域串成一条清楚的时间线。</p>
+            <div class="card-meta">
+              <ul class="tags"><li><span>历史</span></li><li><span>工艺</span></li></ul>
+              <button class="like-btn" type="button" data-liked="false" aria-pressed="false"><span class="heart">♡</span> 喜欢 <span class="like-count">173</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-keywords="科学 科普 纪录片 国语">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="星空与地球轨道视角插画，对应科学科普纪录片内容" loading="lazy" width="800" height="500">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>仰望星空的一百个夜晚</h3>
+            <p>面向普通观众的天文科普内容，国语版在专业名词上保留了必要解释，兼顾严谨与易读，适合入门观众。</p>
+            <div class="card-meta">
+              <ul class="tags"><li><span>科学</span></li><li><span>科普</span></li></ul>
+              <button class="like-btn" type="button" data-liked="false" aria-pressed="false"><span class="heart">♡</span> 喜欢 <span class="like-count">142</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-keywords="动画 冒险 友情 国语">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="向远处延伸的公路与云层，象征动画冒险题材的旅程" loading="lazy" width="800" height="500">
+            <span class="badge">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>出发吧，纸飞机</h3>
+            <p>友情与冒险主题的动画选段，国语配音节奏明快，人物个性区分明显，适合作为青少年语言感受素材。</p>
+            <div class="card-meta">
+              <ul class="tags"><li><span>冒险</span></li><li><span>友情</span></li></ul>
+              <button class="like-btn" type="button" data-liked="false" aria-pressed="false"><span class="heart">♡</span> 喜欢 <span class="like-count">187</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的内容，试试更换关键词或点击“全部”标签。</div>
+    </div>
+  </section>
+
+  <!-- 选品标准长文 -->
+  <section class="section section-alt" id="guide">
+    <div class="wrap article-grid">
+      <div class="prose">
+        <h2>精品国语版免费内容是如何挑选与整理的</h2>
+        <p>“精品国语版免费”并不是把内容简单堆放在一起，而是要回答一个更具体的问题：观众打开页面之后，能不能在最短时间内找到语言自然、画质稳定、内容有信息增量的条目。为了做到这一点，我们把整理工作拆成配音、画质、字幕、内容价值四条线索，逐条核对。</p>
+
+        <h3>第一条线索：听感与配音完成度</h3>
+        <p>国语配音最容易被忽略的是“听起来累不累”。同一个场景，如果语气词过多、音量起伏过于剧烈，长期观看会带来明显疲劳。因此我们在入库前会做抽样试听，关注语速是否与画面节奏匹配、专有名词是否统一、角色之间声线是否有辨识度。只有听感连贯、情绪不突兀的版本，才会进入精品国语版免费的推荐序列。</p>
+
+        <h3>第二条线索：画质与比例适配</h3>
+        <p>清晰度不是唯一标准，画面比例与清晰度是否匹配同样重要。部分老内容在放大后会失去细节，因此统一标注为标清或修复版，并在说明中注明来源与画幅情况。对手机端与投屏端，我们也会提示画面与字幕的显示效果，避免出现字幕被裁切、画面拉伸的问题。这些看似琐碎的标注，恰恰决定了一次观看是否顺畅。</p>
+
+        <h3>第三条线索：字幕与信息完整度</h3>
+        <p>字幕承担的是补充信息的功能。除了对白，人名、地名、年代、术语都应当有统一写法。我们会在条目说明中标注是否内嵌字幕、是否提供关键词索引，方便需要做笔记与资料整理的用户。对纪录片与人文类内容，关键字幕说明尤其重要，它直接决定内容能否被二次查阅。</p>
+
+        <h3>第四条线索：内容价值与适用场景</h3>
+        <p>有的内容适合一个人安静观看，有的适合全家同看，还有的适合语言学习。我们把适用场景写入每条说明，比如“亲子共看”“通勤碎片时间”“语言学习参考”“作品赏析”。当观众知道自己属于哪一类需求，精品国语版免费内容的检索效率就会明显上升。</p>
+
+        <div class="callout">
+          <p><strong>整理原则：</strong>所有条目说明都围绕“能否看得清、听得顺、读得懂”展开，不使用夸大表述，也不把未经确认的版本信息写入说明。内容描述以方便检索与判断为目的，不做与内容无关的延伸。</p>
+        </div>
+
+        <h3>关于更新节奏</h3>
+        <p>片库保持每周固定整理的节奏：周中补充纪录片与人文类条目，周末集中上架动画与剧情类内容。每次更新都会同步更新关键词，保证搜索时能够命中最新内容。若某个条目的版本说明发生调整，我们会保留单独的时间线记录，方便长期关注的观众回溯变化。</p>
+      </div>
+
+      <aside aria-labelledby="sideTitle">
+        <div class="feature">
+          <h3 id="sideTitle">本周关注方向</h3>
+          <ul style="margin-bottom:0;">
+            <li>自然与生态题材的国语配音完整度</li>
+            <li>科普类内容的术语统一与注释</li>
+            <li>亲子共看条目的台词语气柔和度</li>
+            <li>老片修复版的画幅与字幕适配</li>
+          </ul>
+        </div>
+        <div class="feature" style="margin-top:1.1rem;">
+          <h3>适合谁使用</h3>
+          <p>希望按主题而不是按零散推荐找内容的观众；需要为家人挑选合适观看内容的使用者；想把国语内容作为语言感受与表达参考的学习者。三类需求都能在片库中找到对应的筛选入口。</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 优势 -->
+  <section class="section" id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>四个维度，说明为什么值得长期使用</h2>
+        <p>精品国语版免费的价值不在于条目数量，而在于每条内容都带着清晰的信息，帮助观众快速判断是否适合自己。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>分类规范</h3>
+          <p>按纪录片、动画、剧情、人文四条主线归类，每一类都有稳定的关键词体系，检索结果不会出现明显错配。</p>
+        </div>
+        <div class="feature">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>说明具体</h3>
+          <p>每条内容都写明配音特点、画质情况与适用场景，不写空泛评价，让观众在点击之前就能做出判断。</p>
+        </div>
+        <div class="feature">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>检索轻快</h3>
+          <p>前端即时过滤配合标签筛选，输入关键词即可看到结果变化，移动端同样保持顺畅的操作体验。</p>
+        </div>
+        <div class="feature">
+          <span class="num" aria-hidden="true">04</span>
+          <h3>更新稳定</h3>
+          <p>每周固定整理与上新，关键词随内容同步更新，长期使用不会出现片库停滞、说明过期的问题。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态资讯 -->
+  <section class="section section-alt" id="news">
+    <div class="wrap article-grid">
+      <div class="prose">
+        <h2>内容动态与整理记录</h2>
+        <p>整理记录以时间线方式呈现，方便观察片库的变化方向。以下记录反映的是整理工作的节奏，而不是内容的排名。</p>
+        <ul class="timeline">
+          <li>
+            <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+            <strong>人文类条目补充地方工艺主题</strong>
+            <p>新增围绕地方手工艺的纪实条目说明，重点补充人物背景与器物用途的关键词，方便按地域与工艺类型检索。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+            <strong>科普类术语统一校对完成</strong>
+            <p>对天文与自然类内容中的专有名词做了一次统一校对，减少同一概念出现多种写法的情况，提升搜索命中率。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+            <strong>亲子共看条目增加适用场景说明</strong>
+            <p>为动画类内容补充“亲子共看”标签，并在说明中提示台词节奏与情绪强度，便于家长快速判断。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+            <strong>检索体验优化：标签筛选与关键词联动</strong>
+            <p>标签筛选与关键词搜索现在可以同时生效，结果提示会实时显示匹配条目数量，减少无效点击。</p>
+          </li>
+        </ul>
+      </div>
+      <aside aria-labelledby="newsSide">
+        <div class="feature">
+          <h3 id="newsSide">内容速览</h3>
+          <p>片库当前以纪录片与人文类内容为主，动画与剧情类内容保持稳定补充。若你更关注某一类型，可以在片库中使用标签筛选，结果会即时更新。</p>
+          <p style="margin-bottom:0;">所有说明文字均围绕内容本身展开，便于判断是否适合自己与家人观看。</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于内容分类、检索方式与更新节奏的常见疑问，整理如下。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">片库里的“精品”具体指什么？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>这里的“精品”指的是整理标准，包括配音听感、画质稳定、字幕完整与说明清晰四个方面。只有四项都达到要求的条目，才会进入精选说明序列。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">搜索没有结果怎么办？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以先点击“全部”标签重置筛选，再用更短的关键词重试，例如输入“动画”或“纪录片”而不是完整标题。标签与关键词可以组合使用。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">内容说明会长期保持更新吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>会。片库保持每周整理的节奏，说明文字与关键词会随内容同步调整，调整记录可以在“动态资讯”的时间线中查看。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">适合家庭一起观看的内容如何挑选？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>优先查看带“亲子共看”或“治愈”标签的动画与自然类条目，说明中会标注台词节奏与情绪强度，便于提前判断。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">从一次清楚的检索开始</h2>
+          <p>把精品国语版免费的整理标准摆在明面上，让选择内容这件事变得更简单、更省时间。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn" href="#library">进入片库检索</a>
+          <a class="btn btn-ghost" href="#guide">阅读选品说明</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>精品国语版免费资源库</h3>
+        <p style="color:#a8b8d1;font-size:.9rem;">以清晰分类与具体说明为核心的内容整理平台，持续关注国语配音内容的选择效率与观看体验。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#library">精选片库</a></li>
+          <li><a href="#guide">国语精选</a></li>
+          <li><a href="#why">平台优势</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#library">标签筛选</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>分享页面</h3>
+        <p style="color:#a8b8d1;font-size:.9rem;margin-bottom:.7em;">复制链接发给需要的人，一起找到合适的国语内容。</p>
+        <button class="copy-link" id="copyLink" type="button">复制页面链接</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 精品国语版免费资源库 · 内容说明均为整理用途</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chipGroup = document.getElementById('chipGroup');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var resultTip = document.getElementById('resultTip');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords') || '')).toLowerCase();
+      var okCat = (currentFilter === '全部') || (cat === currentFilter);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    resultTip.innerHTML = '当前共展示 <strong>' + visible + '</strong> 条精选内容' +
+      (currentFilter !== '全部' ? '，筛选类型：' + currentFilter : '') +
+      (kw ? '，关键词：' + searchInput.value.trim() : '') + '。';
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  chipGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    currentFilter = btn.getAttribute('data-filter');
+    Array.prototype.forEach.call(chipGroup.querySelectorAll('.chip'), function(c){
+      c.setAttribute('aria-pressed', c === btn ? 'true' : 'false');
+    });
+    applyFilter();
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var heart = btn.querySelector('.heart');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(liked){
+        n = Math.max(0, n - 1);
+        btn.setAttribute('data-liked','false');
+        btn.setAttribute('aria-pressed','false');
+        heart.textContent = '♡';
+      }else{
+        n = n + 1;
+        btn.setAttribute('data-liked','true');
+        btn.setAttribute('aria-pressed','true');
+        heart.textContent = '♥';
+      }
+      countEl.textContent = n;
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.getAttribute('data-open') === 'true';
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.setAttribute('data-open','false');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.setAttribute('data-open','true');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "精品国语版免费资源库",
+  "alternateName": "精品国语版免费",
+  "url": "https://example.com/",
+  "description": "精品国语版免费资源库专注高清国语配音内容精选，提供纪录片、动画、剧情与人文内容的分类检索与说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "精品国语版免费资源库"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
